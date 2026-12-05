@@ -82,7 +82,7 @@
     "@types/react-dom": "^19.3.0",
     "@types/streamsaver": "^2.0.5",
     "@vitejs/plugin-react": "^6.3.0",
-    "@vitest/coverage-istanbul": "^5.1.1",
+    "@vitest/coverage-istanbul": "^5.1.2",
     "autoprefixer": "^10.7.0",
     "dotenv": "^18.0.10",
     "eslint": "^10.15.0",
