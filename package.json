@@ -69,7 +69,7 @@
     ]
   },
   "devDependencies": {
-    "@cloudflare/vite-plugin": "^1.70.1",
+    "@cloudflare/vite-plugin": "^1.72.3",
     "@internxt/eslint-config-internxt": "^2.1.2",
     "@internxt/prettier-config": "^2.0.1",
     "@rollup/plugin-replace": "^6.1.0",
